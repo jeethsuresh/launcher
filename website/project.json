@@ -1,0 +1,71 @@
+{
+  "name": "Glyph",
+  "category": "Home & keyboard",
+  "headline": "Make your phone your own.",
+  "description": "An Android home launcher and an offline system keyboard in one app. Arrange apps, folders and widgets around the way you use your phone.",
+  "platforms": [
+    "Android 8.0+"
+  ],
+  "features": [
+    [
+      "Your home layout",
+      "Customize the grid, app drawer and dock, organize apps into folders and use your own wallpaper."
+    ],
+    [
+      "Widgets where you want them",
+      "Place and resize supported Android widgets alongside your app shortcuts."
+    ],
+    [
+      "A bundled keyboard",
+      "Glyph Keyboard is based on HeliBoard 3.5 and runs as an Android input method."
+    ],
+    [
+      "Local by default",
+      "The launcher needs no account. Home-screen choices remain on your phone; Android lets you change the default Home app at any time."
+    ]
+  ],
+  "connections": [
+    [
+      "Android Home & app intents",
+      "Launch installed applications and serve as the selected system Home app."
+    ],
+    [
+      "Android AppWidget / InputMethod",
+      "Host home-screen widgets and provide the bundled system keyboard."
+    ]
+  ],
+  "note": "Previously called Still Launcher and Still Keyboard. Installing Glyph does not automatically change your default Home app or keyboard.",
+  "accent": "#e3d5b5",
+  "icon": "launcher.svg",
+  "evidence": [
+    "README.md",
+    "THIRD_PARTY.md"
+  ],
+  "slug": "launcher",
+  "repository": "https://github.com/jeethsuresh/launcher",
+  "canonical": "https://jeethsuresh.github.io/launcher/",
+  "reviewed_on": "2026-11-29",
+  "source_revision": "c0112d037566cf73866c780f1e9ebd6495237640",
+  "store_listing": true,
+  "store_url": "https://apps.gravitas.cool/apps/launcher",
+  "store_label": "View in Bazaar",
+  "icon_file": "product.svg",
+  "related": [
+    {
+      "repo": "appstore",
+      "name": "Bazaar"
+    },
+    {
+      "repo": "river",
+      "name": "River"
+    },
+    {
+      "repo": "office",
+      "name": "Office"
+    },
+    {
+      "repo": "spacetime",
+      "name": "Spacetime"
+    }
+  ]
+}

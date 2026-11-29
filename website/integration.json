@@ -1,0 +1,22 @@
+{
+  "name": "Glyph",
+  "slug": "launcher",
+  "repository": "https://github.com/jeethsuresh/launcher",
+  "canonical": "https://jeethsuresh.github.io/launcher/",
+  "reviewed_on": "2026-11-29",
+  "source_revision": "c0112d037566cf73866c780f1e9ebd6495237640",
+  "pcr_role": "none",
+  "provided_protocols": [],
+  "consumed_protocols": [],
+  "registry_api_version": null,
+  "interfaces": [
+    [
+      "Android Home & app intents",
+      "Launch installed applications and serve as the selected system Home app."
+    ],
+    [
+      "Android AppWidget / InputMethod",
+      "Host home-screen widgets and provide the bundled system keyboard."
+    ]
+  ]
+}
