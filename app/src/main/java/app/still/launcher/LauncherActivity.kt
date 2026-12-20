@@ -1066,8 +1066,11 @@ class LauncherActivity : Activity() {
         settingsRow(content, "Glyph Keyboard", "Swipe typing, emoji search, and held toolbar controls", "settings") {
             startActivity(Intent(this, KeyboardSetupActivity::class.java))
         }
-        section(content, "GLYPH")
-        content.addView(label("A quieter kind of home.\nVersion ${BuildConfig.VERSION_NAME} · Works entirely on your device.\nNo ads. No account. No network permission.", 12f, muted).apply { setLineSpacing(dp(6).toFloat(), 1f); setPadding(dp(4), dp(8), 0, dp(24)) })
+        section(content, "VERSION")
+        content.addView(label(helium314.keyboard.settings.screens.appReleaseDetails(this), 15f, ink).apply {
+            setPadding(dp(4), 0, 0, dp(8))
+        })
+        content.addView(label("A quieter kind of home.\nWorks entirely on your device.\nNo ads. No account. No network permission.", 12f, muted).apply { setLineSpacing(dp(6).toFloat(), 1f); setPadding(dp(4), dp(8), 0, dp(24)) })
     }
 
     private fun tinted(hex: String, opacity: Int): Int = (Color.parseColor(hex) and 0x00ffffff) or ((opacity * 255 / 100) shl 24)

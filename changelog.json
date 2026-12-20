@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "0.8.2",
-  "versionCode": 19,
+  "version": "0.8.3",
+  "versionCode": 20,
   "changes": [
-    "Notification badges sit higher and farther right, using the space between icons so they cover less of the artwork."
+    "See the installed app version and release date in Settings and keyboard preferences."
   ]
 }
